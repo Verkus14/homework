@@ -1,0 +1,162 @@
+.page__body {
+	min-width: 375px;
+}
+
+.page__body--no-scroll {
+	overflow: hidden;
+}
+
+.container {
+	width: min(var(--container-more), 100% - var(--container-padding) * 2);
+	margin-inline: auto;
+}
+
+a:focus-visible,
+button:focus-visible {
+	outline: 1px solid #000;
+	outline-offset: 2px;
+}
+
+.main {
+	padding-top: 100px;
+}
+
+.title-big {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-style: normal;
+	/* min-width 375px, max-width 1920px */
+	font-size: clamp(25px, 1.188rem + 1.6vw, 42px);
+	text-box-trim: NONE;
+	line-height: 125%;
+	letter-spacing: 0%;
+	text-align: center;
+}
+
+.title-md {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-style: normal;
+	text-box-trim: NONE;
+	line-height: 120%;
+	letter-spacing: 0%;
+	text-align: right;
+}
+
+@media (width > 768px) {
+	.title-md {
+		font-size: 32px;
+	}
+}
+
+@media (width <= 768px) {
+	.title-md {
+		font-size: 25px;
+	}
+}
+
+@media (width <= 576px) {
+	.title-md {
+		line-height: 100%;
+	}
+}
+
+.title-sm {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-style: normal;
+	font-size: 28px;
+	line-height: 125%;
+	text-align: center;
+	color: #000;
+}
+
+.title-miniature {
+	font-family: var(--font-family);
+	font-weight: 400;
+	font-style: normal;
+
+	line-height: 125%;
+	letter-spacing: 0%;
+	color: #000;
+}
+
+@media (width > 576px) {
+	.title-miniature {
+		font-size: 22px;
+	}
+}
+
+@media (width <= 576px) {
+	.title-miniature {
+		font-size: 18px;
+	}
+}
+
+.text-big {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-style: normal;
+	font-size: 15px;
+	text-box-trim: NONE;
+	line-height: 19.2px;
+	letter-spacing: 0%;
+	text-align: right;
+}
+
+.text-md {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-style: normal;
+	font-size: 14px;
+	text-box-trim: NONE;
+	line-height: 129%;
+	letter-spacing: 0%;
+	text-align: center;
+}
+
+.text-sm {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-style: normal;
+	font-size: 13px;
+	line-height: 129%;
+	text-align: center;
+	color: #000;
+}
+
+/* .text-footer {
+    size: 17px;
+ } */
+
+.news-info__price {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-style: normal;
+}
+
+.idea__text-item {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-style: normal;
+	line-height: 125%;
+	color: #000;
+}
+
+@media (width > 768px) {
+	.idea__text-item {
+		font-size: 24px;
+	}
+}
+
+@media (width <= 768px) {
+	.idea__text-item {
+		font-size: 20px;
+	}
+}
+
+@media (width <= 576px) {
+	.idea__text-item {
+		font-size: 16px;
+	}
+}
