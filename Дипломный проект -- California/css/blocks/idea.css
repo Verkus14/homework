@@ -36,6 +36,7 @@
 	color: #000;
 	margin-inline: auto;
 	width: fit-content;
+	padding-bottom: 24px;
 }
 
 .idea__link::after {

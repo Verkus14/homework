@@ -75,7 +75,6 @@ button:focus-visible {
 	font-family: var(--font-family);
 	font-weight: 400;
 	font-style: normal;
-
 	line-height: 125%;
 	letter-spacing: 0%;
 	color: #000;
@@ -125,9 +124,14 @@ button:focus-visible {
 	color: #000;
 }
 
-/* .text-footer {
-    size: 17px;
- } */
+.text-footer {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-style: normal;
+	font-size: 17px;
+	line-height: 127%;
+	color: #000;
+}
 
 .news-info__price {
 	font-family: var(--font-family-2);

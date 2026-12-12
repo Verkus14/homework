@@ -1,0 +1,144 @@
+.more {
+	margin-bottom: 28px;
+}
+
+.more__title {
+	padding-top: 32px;
+}
+
+.more__form {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	padding: 0 20px;
+	border: 1px solid #c5c5c5;
+	border-radius: 100px;
+	max-width: 650px;
+	height: 60px;
+	margin: 0 auto;
+	background: #f8f9fa;
+	margin: 14px auto 18px;
+}
+
+.more__actions-button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 29px;
+	height: 30px;
+	color: #000;
+}
+
+.more__actions-icon {
+	stroke: currentColor;
+}
+
+.more__input {
+	width: 100%;
+	height: 100%;
+	border: none;
+	background: transparent;
+	outline: none;
+	text-align: left;
+}
+
+.more__input::placeholder {
+	color: #000;
+	opacity: 1;
+}
+
+.more__tags {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: 7px;
+	max-width: 560px;
+	width: 100%;
+	margin: 18px auto 0;
+}
+
+.more__item {
+	padding: 12px 22px;
+	border: 1px solid #c5c5c5;
+	border-radius: 200px;
+	cursor: pointer;
+	transition:
+		background-color var(--transition-time),
+		color var(--transition-time);
+}
+
+.more__item:hover {
+	background-color: #000;
+	color: #fff;
+}
+
+.more__subscribe {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	max-width: 935px;
+	width: 100%;
+	min-height: 450px;
+	margin: 61px auto 0;
+	border-radius: 16px;
+	background-color: var(--bg-color);
+}
+
+.more__subscribe-title {
+	padding-top: 47px;
+}
+
+.more__subscribe-text {
+	font-family: var(--font-family-2);
+	font-weight: 400;
+	font-size: 16px;
+	line-height: 120%;
+	text-align: center;
+	color: #000;
+}
+
+.more__subscribe-img {
+	margin-top: 14px;
+	display: block;
+}
+
+.more__subscribe-form {
+	display: flex;
+	max-width: 400px;
+	width: 100%;
+	height: 50px;
+}
+
+.more__subscribe-input {
+	width: 100%;
+	height: 100%;
+	padding: 0 32px;
+	border: 1px solid #000;
+	border-right: none;
+	border-radius: 54px 0 0 54px;
+	background: transparent;
+	outline: none;
+	text-align: left;
+}
+
+.more__subscribe-input::placeholder {
+	color: #000;
+	opacity: 1;
+}
+
+.more__subscribe-button {
+	flex-shrink: 0;
+	max-width: 115px;
+	width: 100%;
+	height: 100%;
+	background: #000;
+	border-radius: 0 200px 200px 0;
+	color: #fff;
+	cursor: pointer;
+	transition: opacity var(--transition-time);
+}
+
+.more__subscribe-button:hover {
+	opacity: 0.85;
+}
